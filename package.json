@@ -24,13 +24,13 @@
   "homepage": "https://github.com/samuelfullerthomas/bookmarklets",
   "devDependencies": {
     "@eslint/js": "10.0.1",
-    "@types/node": "26.6.6",
+    "@types/node": "26.6.12",
     "esbuild": "0.28.2",
-    "eslint": "10.13.0",
-    "globals": "17.13.0",
-    "markdown-it": "15.0.3",
-    "prettier": "3.9.10",
-    "typescript": "7.0.2"
+    "eslint": "10.17.0",
+    "globals": "17.15.1",
+    "markdown-it": "15.2.2",
+    "prettier": "3.10.3",
+    "typescript": "7.1.2"
   },
   "type": "module"
 }
