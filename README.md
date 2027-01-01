@@ -15,7 +15,7 @@ npm test        # eslint + tsc type-check + prettier check + build tests
 npm run build   # build the page into dist/index.html
 ```
 
-Pushing to `master` builds the page and deploys it to GitHub Pages; the built
+Pushing to `main` builds the page and deploys it to GitHub Pages; the built
 HTML isn't committed.
 
 Add a bookmarklet as `bookmarklets/<name>/index.js` plus a `README.md` whose
